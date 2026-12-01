@@ -26,7 +26,7 @@ O objetivo central é a **construção do sistema em Python**. As demais discipl
 - **LOPAL:** Link do wireframe, repositório com o código-fonte Python e demonstração do sistema em funcionamento no contêiner acessado pelo cliente windows e linux.
 - **LIMA:** Link do protótipo, repositório com o código-fonte HTML/CSS e demostração da Landing Page em funcionamento no contêiner acessado pelo cliente windows e linux.
 - **SOP / ARI:** Relatório de Infraestrutura contendo registro (fotos e prints) dos procedimentos de configuração de rede e contêineres (Formato: PDF).
-- **Vídeo Pitch:** Um único vídeo editado e formatado, demonstrando o projeto em funcionamento. **Regra:** máximo de 1 minuto de fala por integrante.
+- **Vídeo Pitch:** Um único vídeo editado e formatado, demonstrando o projeto em funcionamento. **Regra:** máximo de 1 minuto de fala por integrante. (Realize o upload no YouTube como não listado público e adicione o link à entrega).
 - **Repositório Central (GitHub/GitLab):** Deve conter um `README.md` estruturado com:
   1. Nome e link (perfil) de todos os integrantes.
   2. Breve resumo da principal contribuição técnica de cada membro.
